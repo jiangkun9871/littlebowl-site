@@ -2,7 +2,7 @@
 
 <a href="https://jiangkun9871.github.io/littlebowl-site/"><img width="100%" src="images/share.jpg" alt="小碗 littlebowl · 好好吃饭，开心动起来。"></a>
 
-**[打开小碗网站](https://jiangkun9871.github.io/littlebowl-site/)　·　[试算一餐](https://jiangkun9871.github.io/littlebowl-site/#demo)　·　[English](https://jiangkun9871.github.io/littlebowl-site/en/)　·　[数据使用说明](https://jiangkun9871.github.io/littlebowl-site/privacy.html)**
+**[打开小碗网站](https://jiangkun9871.github.io/littlebowl-site/)　·　[试算一餐](https://jiangkun9871.github.io/littlebowl-site/#demo)　·　[English](https://jiangkun9871.github.io/littlebowl-site/en/)　·　[隐私政策](https://jiangkun9871.github.io/littlebowl-site/privacy.html) · [使用帮助](https://jiangkun9871.github.io/littlebowl-site/support.html)**
 
 </div>
 
